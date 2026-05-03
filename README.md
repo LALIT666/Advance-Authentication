@@ -1,4 +1,4 @@
-<h1 align="center">Advanced Auth Tutorial 🔒 </h1>
+<h1 align="center">Advanced In House Authentication</h1>
 
 ![Demo App](/frontend/public/appSS.png)
 
@@ -27,7 +27,7 @@ About This Course:
 - 🔄 Implementing Forgot Password
 - 🚀 Super Detailed Deployment
 
-### Setup .env file
+### 1) Setup .env file
 
 ```bash
 MONGO_URI=your_mongo_uri
@@ -41,7 +41,7 @@ MAILTRAP_ENDPOINT=https://send.api.mailtrap.io/
 CLIENT_URL= http://localhost:5173
 ```
 
-### Run this app locally
+### 2) Run this app locally
 
 ```shell
 npm run build
@@ -53,4 +53,4 @@ npm run build
 npm run start
 ```
 
-### I'll see you in the next one! 🚀
+### Basically you can use this thing as it is in any project!
